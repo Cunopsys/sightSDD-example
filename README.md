@@ -51,4 +51,4 @@ maintainer: Gate 4 OK, status done
 
 Two refusals are expected. The first `sdd coord claim` for T-02 must return code 2 and identify Alice’s T-01 and the shared component. Bob retries after Alice releases her lease and `sdd integrate` merges her work. The second refusal comes from Gate 4, the final acceptance check. The reviewer verifies both Git authors and test files in a clean clone, reruns the tests and records the results. Only then does the maintainer confirm all four criteria and accept the work.
 
-Tested with sightSDD 0.2.2. [Platform guide](https://github.com/Cunopsys/sightSDD/blob/main/README.md) · [Apache-2.0](LICENSE)
+Tested with sightSDD 0.2.3. [Platform guide](https://github.com/Cunopsys/sightSDD/blob/main/README.md) · [Apache-2.0](LICENSE)
